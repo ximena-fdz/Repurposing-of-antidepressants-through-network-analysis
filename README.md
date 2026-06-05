@@ -94,7 +94,7 @@ Scripts (Python and R) for article <b>Network analysis of potential antidepressa
   </ol>
   
  ## Obtaining results:
- Please consider that all the results and essential data will be located in the directories ./data and ./img. Csv files will be located in data and heatmaps, gsea or hierarchical clustering will be located on img. 
+ Please consider that all the results and essential data will be located in the directories ./data and ./img. Csv files will be located in data and heatmaps, gsea or hierarchical clustering will be located on img. Additionally, the 3 final networks are also provided pre-generated under ./supplements, so they can be inspected or reused without running the full pipeline.
   <ol>
   <li>Run script python_scripts.sh</li>
   <li>Run Starting_script_R.R</br>
